@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  自适应图标前景：白色盾牌 + 橙色斜杠（= 拦截广告）
+  画布 108x108，主体控制在中心 72x72 安全区（18~90）内，
+  避免被各家启动器的圆形/方形遮罩裁切。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 盾牌（白色） -->
+    <path
+        android:pathData="M54,21.5 C48.2,24.6 40.4,28.0 31.0,30.6 C31.0,30.6 30.4,49.5 30.4,55.0 C30.4,69.4 40.2,79.2 54,86.8 C67.8,79.2 77.6,69.4 77.6,55.0 C77.6,49.5 77.0,30.6 77.0,30.6 C67.6,28.0 59.8,24.6 54,21.5 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- 斜杠（橙色，圆头，贯穿盾牌 = 屏蔽） -->
+    <path
+        android:pathData="M36.5,74.5 L71.5,35.5"
+        android:strokeColor="#FFB020"
+        android:strokeWidth="9"
+        android:strokeLineCap="round" />
+</vector>

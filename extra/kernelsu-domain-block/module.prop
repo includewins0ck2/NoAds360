@@ -1,0 +1,6 @@
+id=noads360block
+name=360智慧生活 广告域名封锁
+version=v1.0
+versionCode=1
+author=db
+description=开机自动阻断 360智慧生活 的广告接口 ad.iot.360.cn（按 TLS 域名匹配，不依赖 IP，CDN 换 IP 也有效）。配合 LSPosed 模块「360智慧生活去广告」使用：前者负责原生广告 SDK，本模块负责 Flutter 自营推广位。

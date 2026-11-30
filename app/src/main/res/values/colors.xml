@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 图标底色：360 品牌绿 -->
+    <color name="ic_launcher_bg_start">#12B76A</color>
+    <color name="ic_launcher_bg_end">#047857</color>
+</resources>
