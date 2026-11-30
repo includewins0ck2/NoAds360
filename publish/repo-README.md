@@ -2,6 +2,10 @@
 
 针对 **360 智慧生活**（`com.qihoo.smart`）的 LSPosed 模块，把 App 内的广告与推销清理干净，不影响设备控制、云录像、实时画面等核心功能。
 
+- 源码仓库：<https://github.com/includewins0ck2/NoAds360>
+- 问题反馈：<https://github.com/includewins0ck2/NoAds360/issues>
+- 下载：见本仓库右侧 Releases（首个版本 `1-1.0`）
+
 ## 功能
 
 | 类型 | 处理方式 |
@@ -58,7 +62,7 @@
 
 ## 反馈
 
-- 问题与建议：请到源码仓库提 issue
+- 问题与建议：请到 <https://github.com/includewins0ck2/NoAds360/issues> 提 issue
 - 反馈时请附上：App 版本号（设置 → 关于）、LSPosed 版本、复现步骤、截图
 
 ## 免责声明
