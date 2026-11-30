@@ -52,15 +52,30 @@ bash tools/build-release.sh includewins0ck2 1 1.0
 
 ---
 
-## 3. 第 2 步：建源码仓库（可选，但强烈建议）
+## 3. 第 2 步：建源码仓库 ✅ 已完成
 
 LSPosed 仓库只放介绍，**源码放你自己的 GitHub 仓库**，两个好处：站点能显示 Source 链接；用户能提 issue 反馈。
 
+> **状态：已完成（2026-11-30）**
+> 仓库地址：<https://github.com/includewins0ck2/NoAds360>（public，27 个文件，默认分支 `main`，首个提交 `41affff`）
+> 已确认远程无 `keystore/`、`keystore.properties`、`dist/`、`build/`、任何 `.jks` 或 `.apk`。
+
+后续更新源码时，在同一目录执行：
+
 ```bash
 cd /e/xposed/360/NoAds360
+git status                 # 确认 keystore/、keystore.properties、dist/ 未出现
+git add -A
+git commit -m "说明这次改了什么"
+git push
+```
+
+首次从零建仓库的做法（备查）：
+
+```bash
 git init
 git add .
-git status                 # 确认 keystore/、keystore.properties、dist/ 未被加入
+git status                 # 必须确认密钥文件不在列表里
 git commit -m "NoAds360 v1.0: 360智慧生活去广告模块"
 git branch -M main
 git remote add origin https://github.com/includewins0ck2/NoAds360.git
