@@ -87,7 +87,11 @@ git push -u origin main
 
 ---
 
-## 4. 第 3 步：提交申请 issue
+## 4. 第 3 步：提交申请 issue ✅ 已完成
+
+> **状态：已完成（2026-11-30）**
+> Issue：<https://github.com/Xposed-Modules-Repo/submission/issues/2862>（机器人已处理并自动关闭）
+> 机器人约 20 秒建好仓库 `Xposed-Modules-Repo/io.github.includewins0ck2.noads360`，maintain 邀请已接受。
 
 打开 <https://github.com/Xposed-Modules-Repo/submission/issues/new>，按 `publish/ISSUE.md` 填写：
 
@@ -102,7 +106,11 @@ git push -u origin main
 
 ---
 
-## 5. 第 4 步：初始化仓库
+## 5. 第 4 步：初始化仓库 ✅ 已完成
+
+> **状态：已完成（2026-11-30）**
+> 仓库 <https://github.com/Xposed-Modules-Repo/io.github.includewins0ck2.noads360>
+> 已有：描述 `360智慧生活去广告`、Homepage 指向源码 issues、`SUMMARY`、`README.md`。
 
 进入新仓库，做三件事：
 
@@ -116,7 +124,12 @@ git push -u origin main
 
 ---
 
-## 6. 第 5 步：发 Release
+## 6. 第 5 步：发 Release ✅ 已完成
+
+> **状态：已完成（2026-11-30）**
+> <https://github.com/Xposed-Modules-Repo/io.github.includewins0ck2.noads360/releases/tag/1-1.0>
+> tag `1-1.0`、title `1.0`、附件 `io.github.includewins0ck2.noads360-1.0.apk`（655,658 字节）。
+> 源码仓库也有同名同版本的 Release，方便直接下载。
 
 在该仓库 → Releases → **Draft a new release**：
 
